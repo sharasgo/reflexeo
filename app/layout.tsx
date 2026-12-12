@@ -44,23 +44,33 @@ export const metadata: Metadata = {
     title: "Reflexeo | Agence SEO, Paid Media & Data",
     description:
       "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
+    images: [
+      {
+        url: `${SITE_URL}/images/hero-reflexeo-studio.jpg`,
+        width: 1200,
+        height: 630,
+        alt: "Reflexeo — Agence SEO, Paid Media & Data",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "Reflexeo | Agence SEO, Paid Media & Data",
     description:
       "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
+    images: [`${SITE_URL}/images/hero-reflexeo-studio.jpg`],
   },
   icons: {
     icon: [
-      {
-        url: "/assets/aistudio/Gemini_Generated_Image_cz01y7cz01y7cz01_484aa721.jpeg",
-        type: "image/jpeg",
-      },
-      { url: "/favicon.ico", sizes: "any" },
+      { url: "/favicon.ico?v=2", sizes: "any" },
+      { url: "/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
     ],
-    shortcut: "/assets/aistudio/Gemini_Generated_Image_cz01y7cz01y7cz01_484aa721.jpeg",
-    apple: "/assets/aistudio/Gemini_Generated_Image_cz01y7cz01y7cz01_484aa721.jpeg",
+    shortcut: "/favicon.ico?v=2",
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
 };
 

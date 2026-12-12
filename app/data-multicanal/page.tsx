@@ -8,16 +8,16 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Data & Analytics',
+  title: 'Tracking & Data',
   description:
-    "Infrastructure tracking server-side, attribution multi-touch et dashboards sur mesure pour piloter votre croissance omnicanale par la data.",
+    "Infrastructure GTM server-side RGPD, modèles d'attribution multi-touch et dashboards BigQuery sur mesure pour piloter votre croissance data.",
   path: '/data-multicanal',
 });
 
 export default function DataPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Data & Analytics', path: '/data-multicanal' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Tracking & Data', path: '/data-multicanal' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
@@ -26,7 +26,7 @@ export default function DataPage() {
             Intelligence &amp; Analytics
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-8 text-balance">
-            Data &amp; Attribution Multi-Canal
+            Tracking &amp; Data
           </h1>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-6">
@@ -205,25 +205,25 @@ export default function DataPage() {
         links={[
           {
             href: '/services',
-            label: 'Services',
+            label: 'Expertises',
             tag: 'Pôles',
-            summary: 'Découvrez nos 4 pôles complémentaires : SEO, Meta Ads, Google Ads et Data.',
+            summary: 'Découvrez nos 4 pôles complémentaires : SEO, Social Ads, Search Ads et Data.',
           },
           {
             href: '/seo-audit',
-            label: 'SEO & Audit',
+            label: 'Audit SEO',
             tag: 'Organique',
             summary: 'Audits techniques et suivi de logs pour fiabiliser votre visibilité Search.',
           },
           {
             href: '/solutions',
-            label: 'Solutions',
+            label: 'Dispositifs',
             tag: 'Croissance',
             summary: 'Feuilles de route d’acquisition adaptées à votre business model.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Audit Data',
             summary: 'Faites auditer votre tracking server-side et votre attribution par nos ingénieurs.',
           },

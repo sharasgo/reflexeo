@@ -11,16 +11,16 @@ import { cn } from '@/lib/utils';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Services',
+  title: 'Expertises',
   description:
-    "Découvrez nos services d'acquisition digitale : SEO technique, Google Ads, Meta Ads, CRO et architecture data pour accélérer votre ROI.",
+    "Découvrez les expertises d'acquisition Reflexeo : SEO technique, Search Ads, Social Ads et tracking server-side pour piloter votre croissance.",
   path: '/services',
 });
 
 const coreServices = [
   {
     code: '01',
-    name: 'SEO & Audit',
+    name: 'Audit SEO',
     href: '/seo-audit',
     summary:
       'Audit technique approfondi, architecture sémantique, Core Web Vitals et netlinking de puissance pour capter un trafic organique qualifié.',
@@ -28,7 +28,7 @@ const coreServices = [
   },
   {
     code: '02',
-    name: 'Meta Ads',
+    name: 'Social Ads',
     href: '/meta-ads',
     summary:
       'Campagnes Facebook et Instagram axées performance : production créative UGC, tracking CAPI server-side et scaling rentable du ROAS.',
@@ -36,7 +36,7 @@ const coreServices = [
   },
   {
     code: '03',
-    name: 'Google Ads',
+    name: 'Search Ads',
     href: '/google-ads',
     summary:
       'Architecture SEA Search, Shopping et Performance Max optimisée autour du Quality Score et de la rentabilité nette de chaque conversion.',
@@ -44,7 +44,7 @@ const coreServices = [
   },
   {
     code: '04',
-    name: 'Data & Analytics',
+    name: 'Tracking & Data',
     href: '/data-multicanal',
     summary:
       'Collecte server-side conforme RGPD, modèles d’attribution multi-touch et tableaux de bord unifiés pour piloter votre croissance par les faits.',
@@ -55,16 +55,16 @@ const coreServices = [
 export default function ServicesPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Services', path: '/services' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Expertises', path: '/services' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
-            Expertises &amp; Acquisition
+            Pôles d&apos;acquisition digitale
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Nos services d&apos;acquisition
+            Expertises
           </h1>
           <div className="max-w-3xl space-y-8">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -78,7 +78,7 @@ export default function ServicesPage() {
                 href="/solutions"
                 className={cn(buttonVariants({ variant: 'trendyOutline' }), 'px-7 py-3.5 h-auto text-sm')}
               >
-                Voir nos solutions
+                Dispositifs
               </Link>
             </div>
           </div>
@@ -154,13 +154,13 @@ export default function ServicesPage() {
                 'px-6 py-3.5 h-auto text-sm bg-[#1D4ED8] hover:bg-blue-600 text-white'
               )}
             >
-              Consulter nos études de cas
+              Réalisations
             </Link>
             <Link
               href="/contact"
               className="inline-flex items-center justify-center rounded-md border border-white/25 px-6 py-3.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors"
             >
-              Prendre contact
+              Rendez-vous
             </Link>
           </div>
         </div>
@@ -170,25 +170,25 @@ export default function ServicesPage() {
         links={[
           {
             href: '/solutions',
-            label: 'Solutions',
+            label: 'Dispositifs',
             tag: 'Par secteur',
             summary: 'Dispositifs de croissance adaptés aux enjeux E-commerce, SaaS B2B et Lead Generation.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Résultats',
             summary: 'Performances mesurées en trafic organique, ROAS et chiffre d’affaires incrémental.',
           },
           {
             href: '/a-propos',
-            label: 'À propos',
-            tag: 'Vision',
+            label: 'Vision',
+            tag: 'Manifeste',
             summary: 'La culture data-driven et les experts seniors qui accompagnent votre croissance.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Audit',
             summary: 'Échangez directement avec un consultant Reflexeo sur vos objectifs d’acquisition.',
           },

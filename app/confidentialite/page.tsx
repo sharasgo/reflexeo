@@ -8,7 +8,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Confidentialité',
   description:
-    "Politique de confidentialité et gestion des données personnelles RGPD de Reflexeo : collecte, cookies, sécurité et droits des utilisateurs.",
+    "Politique de confidentialité et gestion des données personnelles RGPD de Reflexeo : collecte, cookies, conservation et droits utilisateurs.",
   path: '/confidentialite',
 });
 
@@ -21,7 +21,7 @@ export default function Confidentialite() {
         <div className="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl p-8 md:p-12 space-y-6">
           <div className="text-xs font-semibold text-[#1D4ED8]">Protection des données &amp; RGPD</div>
           <h1 className="text-3xl md:text-5xl font-bold font-display tracking-tight text-[#0B132B]">
-            Politique de confidentialité
+            Confidentialité
           </h1>
           <div className="space-y-5 text-slate-600 leading-relaxed text-sm md:text-base">
             <p>
@@ -30,7 +30,7 @@ export default function Confidentialite() {
             <p>
               Les informations transmises via nos formulaires sont utilisées exclusivement pour répondre à vos demandes d&apos;audit ou de contact. Vous pouvez exercer vos droits d&apos;accès, de rectification ou de suppression à tout moment via la page{' '}
               <Link href="/contact" className="text-[#1D4ED8] underline underline-offset-4 hover:text-[#0B132B] transition-colors">
-                Contact
+                Rendez-vous
               </Link>{' '}
               ou consulter nos{' '}
               <Link href="/mentions-legales" className="text-[#1D4ED8] underline underline-offset-4 hover:text-[#0B132B] transition-colors">

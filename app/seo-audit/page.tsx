@@ -8,25 +8,25 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'SEO & Audit',
+  title: 'Audit SEO',
   description:
-    "Audit technique SEO complet, stratégie sémantique et netlinking de puissance par Reflexeo pour dominer durablement les résultats Google.",
+    "Audit technique SEO complet, analyse de logs, stratégie sémantique et netlinking par Reflexeo pour développer durablement votre trafic Google.",
   path: '/seo-audit',
 });
 
 export default function SEOPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'SEO & Audit', path: '/seo-audit' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Audit SEO', path: '/seo-audit' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
-            Expertise Search &amp; Devis
+            Référencement naturel &amp; Technique
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-8 text-balance">
-            SEO Technique &amp; Audit Complet
+            Audit SEO
           </h1>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
             <div className="lg:col-span-7 space-y-8">
@@ -212,26 +212,26 @@ export default function SEOPage() {
         links={[
           {
             href: '/google-ads',
-            label: 'Google Ads',
+            label: 'Search Ads',
             tag: 'SEA',
             summary: 'Accélérez immédiatement vos conversions en synergie avec votre croissance SEO.',
           },
           {
             href: '/data-multicanal',
-            label: 'Data & Analytics',
-            tag: 'Tracking',
+            label: 'Tracking & Data',
+            tag: 'Analytics',
             summary: 'Mesurez précisément la contribution organique à votre chiffre d’affaires.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Résultats',
             summary: 'Exemples chiffrés de refontes et progressions organiques pilotées par Reflexeo.',
           },
           {
             href: '/contact',
-            label: 'Contact',
-            tag: 'Audit',
+            label: 'Rendez-vous',
+            tag: 'Diagnostic',
             summary: 'Demandez un premier diagnostic technique de votre site.',
           },
         ]}

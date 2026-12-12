@@ -7,25 +7,25 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Google Ads',
+  title: 'Search Ads',
   description:
-    "Agence certifiée Google Partner : architecture SEA scalable, optimisation du Quality Score et pilotage temps réel pour maximiser votre ROI.",
+    "Agence certifiée Google Partner : architecture Search Ads et Shopping scalable, optimisation du Quality Score et pilotage orienté rentabilité.",
   path: '/google-ads',
 });
 
 export default function GoogleAdsPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Google Ads', path: '/google-ads' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Search Ads', path: '/google-ads' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
-            Performance &amp; ROI Search
+            Google Ads · Search &amp; Shopping
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Google Ads &amp; Architecture SEA
+            Search Ads
           </h1>
           <div className="max-w-3xl space-y-8">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -144,25 +144,25 @@ export default function GoogleAdsPage() {
         links={[
           {
             href: '/seo-audit',
-            label: 'SEO & Audit',
+            label: 'Audit SEO',
             tag: 'Organique',
             summary: 'Réduisez votre dépendance au CPC en capitalisant sur les requêtes rentables en SEO.',
           },
           {
             href: '/meta-ads',
-            label: 'Meta Ads',
-            tag: 'Social Ads',
+            label: 'Social Ads',
+            tag: 'Meta Ads',
             summary: 'Déployez vos campagnes Facebook et Instagram pour stimuler la demande amont.',
           },
           {
             href: '/solutions',
-            label: 'Solutions',
-            tag: 'Dispositifs',
+            label: 'Dispositifs',
+            tag: 'Par modèle',
             summary: 'Architectures d’acquisition sur mesure pour E-commerce, SaaS B2B et Lead Gen.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Estimation',
             summary: 'Obtenez une analyse gratuite de votre compte Google Ads actuel.',
           },

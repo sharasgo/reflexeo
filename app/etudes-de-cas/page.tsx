@@ -11,9 +11,9 @@ import { cn } from '@/lib/utils';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Études de cas',
+  title: 'Réalisations',
   description:
-    "Explorez nos études de cas clients et résultats mesurés en SEO, Meta Ads et Google Ads : croissance organique, ROAS et CA incrémental.",
+    "Explorez nos réalisations clients mesurées en SEO, Search Ads et Social Ads : croissance organique, baisse du CAC et amélioration du ROAS.",
   path: '/etudes-de-cas',
 });
 
@@ -28,8 +28,8 @@ const cases = [
     action:
       'Refonte technique SEO complète, nettoyage de 18 000 URLs parasites et déploiement d’une matrice créative UGC sur Meta Ads.',
     levers: [
-      { label: 'SEO & Audit', href: '/seo-audit' },
-      { label: 'Meta Ads', href: '/meta-ads' },
+      { label: 'Audit SEO', href: '/seo-audit' },
+      { label: 'Social Ads', href: '/meta-ads' },
     ],
   },
   {
@@ -42,8 +42,8 @@ const cases = [
     action:
       'Restructuration SEA par intention commerciale, optimisation du Quality Score et connexion CRM / CAPI server-side.',
     levers: [
-      { label: 'Google Ads', href: '/google-ads' },
-      { label: 'Data & Analytics', href: '/data-multicanal' },
+      { label: 'Search Ads', href: '/google-ads' },
+      { label: 'Tracking & Data', href: '/data-multicanal' },
     ],
   },
   {
@@ -56,8 +56,8 @@ const cases = [
     action:
       'Mise en place du tracking CAPI avancé, production de sprints créatifs bi-mensuels et retargeting dynamique par cohortes.',
     levers: [
-      { label: 'Meta Ads', href: '/meta-ads' },
-      { label: 'Solutions', href: '/solutions' },
+      { label: 'Social Ads', href: '/meta-ads' },
+      { label: 'Dispositifs', href: '/solutions' },
     ],
   },
   {
@@ -70,8 +70,8 @@ const cases = [
     action:
       'Déploiement de cocons sémantiques géolocalisés, optimisation Core Web Vitals et refonte des landing pages d’acquisition.',
     levers: [
-      { label: 'SEO & Audit', href: '/seo-audit' },
-      { label: 'Services', href: '/services' },
+      { label: 'Audit SEO', href: '/seo-audit' },
+      { label: 'Expertises', href: '/services' },
     ],
   },
 ];
@@ -79,7 +79,7 @@ const cases = [
 export default function EtudesDeCasPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Études de cas', path: '/etudes-de-cas' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Réalisations', path: '/etudes-de-cas' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
@@ -88,7 +88,7 @@ export default function EtudesDeCasPage() {
             Track Record &amp; Preuves
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Études de cas clients
+            Réalisations
           </h1>
           <div className="max-w-3xl space-y-8">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -162,25 +162,25 @@ export default function EtudesDeCasPage() {
         links={[
           {
             href: '/services',
-            label: 'Services',
+            label: 'Expertises',
             tag: 'Pôles',
-            summary: 'Explorez nos expertises SEO technique, Meta Ads, Google Ads et Data.',
+            summary: 'Explorez nos expertises SEO technique, Social Ads, Search Ads et Data.',
           },
           {
             href: '/solutions',
-            label: 'Solutions',
+            label: 'Dispositifs',
             tag: 'Sur mesure',
             summary: 'Des programmes d’acquisition calibrés pour E-commerce, SaaS et Scale-ups.',
           },
           {
             href: '/a-propos',
-            label: 'À propos',
+            label: 'Vision',
             tag: 'Identité',
             summary: 'Découvrez la méthode, l’équipe et les certifications derrière nos résultats.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Projet',
             summary: 'Discutez de vos objectifs de croissance avec nos experts seniors.',
           },

@@ -7,25 +7,25 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Meta Ads',
+  title: 'Social Ads',
   description:
-    "Campagnes Meta Ads haute performance sur Facebook et Instagram : créatives UGC, tracking CAPI et retargeting dynamique orientés ROAS.",
+    "Campagnes Social Ads performantes sur Facebook et Instagram : sprints créatifs UGC, tracking CAPI server-side et pilotage orienté ROAS net.",
   path: '/meta-ads',
 });
 
 export default function MetaAdsPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Meta Ads', path: '/meta-ads' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Social Ads', path: '/meta-ads' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
-            Performance &amp; Social Ads
+            Meta Ads · Facebook &amp; Instagram
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Meta Ads haute performance
+            Social Ads
           </h1>
           <div className="max-w-3xl space-y-8">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -145,26 +145,26 @@ export default function MetaAdsPage() {
         links={[
           {
             href: '/google-ads',
-            label: 'Google Ads',
+            label: 'Search Ads',
             tag: 'Paid Search',
             summary: 'Captez la demande intentionniste sur Google en complément de vos campagnes Social.',
           },
           {
             href: '/data-multicanal',
-            label: 'Data & Analytics',
+            label: 'Tracking & Data',
             tag: 'CAPI & Tracking',
             summary: 'Fiabilisez vos signaux conversions server-side pour nourrir l’algorithme Meta.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'ROAS',
             summary: 'Résultats mesurés sur des marques e-commerce et DNVB accompagnées par Reflexeo.',
           },
           {
             href: '/services',
-            label: 'Services',
-            tag: 'Expertises',
+            label: 'Expertises',
+            tag: 'Pôles',
             summary: 'Découvrez l’ensemble de nos leviers d’acquisition digitale orientés rentabilité.',
           },
         ]}

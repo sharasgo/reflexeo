@@ -10,9 +10,9 @@ import { cn } from '@/lib/utils';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Carrières',
+  title: 'Recrutement',
   description:
-    "Rejoignez l'équipe Reflexeo : postes ouverts en SEO technique, Media Buying, Data Analytics et stratégie digitale au cœur de la performance.",
+    "Rejoignez l'équipe Reflexeo : postes ouverts en SEO technique, Media Buying et Analytics Engineering au sein d'une structure agile et senior.",
   path: '/carrieres',
 });
 
@@ -43,16 +43,16 @@ const openRoles = [
 export default function CarrieresPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Carrières', path: '/carrieres' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Recrutement', path: '/carrieres' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
-            Recrutement &amp; Talents
+            Talents &amp; Carrières
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Carrières chez Reflexeo
+            Recrutement
           </h1>
           <div className="max-w-3xl">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -103,7 +103,7 @@ export default function CarrieresPage() {
                 'px-6 py-3 h-auto text-xs bg-[#1D4ED8] hover:bg-blue-600 text-white shrink-0'
               )}
             >
-              Nous écrire
+              Rendez-vous
             </Link>
           </div>
         </div>
@@ -113,25 +113,25 @@ export default function CarrieresPage() {
         links={[
           {
             href: '/a-propos',
-            label: 'À propos',
+            label: 'Vision',
             tag: 'Culture',
             summary: 'Découvrez nos valeurs, notre vision et l’équipe de direction Reflexeo.',
           },
           {
             href: '/agence',
-            label: "L'Agence",
+            label: 'Méthode',
             tag: 'Organisation',
             summary: 'Comment nous structurons nos pôles seniors pour délivrer une performance durable.',
           },
           {
             href: '/services',
-            label: 'Services',
+            label: 'Expertises',
             tag: 'Métiers',
             summary: 'Les 4 expertises cœur de métier sur lesquelles travaillent nos consultants.',
           },
           {
             href: '/blog',
-            label: 'Journal',
+            label: 'Publications',
             tag: 'Veille',
             summary: 'Nos publications techniques et analyses de fond sur le Search et le Paid Media.',
           },

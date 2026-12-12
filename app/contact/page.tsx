@@ -7,23 +7,23 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Contact',
+  title: 'Rendez-vous',
   description:
-    "Contactez les experts Reflexeo pour un audit SEO, une estimation Google Ads ou Meta Ads et lancez votre stratégie d'acquisition digitale.",
+    "Prenez rendez-vous avec un consultant senior Reflexeo pour un audit SEO, une estimation Search ou Social Ads et un plan d'action sous 24h.",
   path: '/contact',
 });
 
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Contact', path: '/contact' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Rendez-vous', path: '/contact' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-12 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">Démarrer un projet</div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Contactez nos experts
+            Rendez-vous
           </h1>
           <p className="text-lg md:text-xl text-slate-600 leading-relaxed max-w-3xl mb-12">
             Une question sur votre SEO, vos campagnes Meta Ads, Google Ads ou votre tracking ? Nos consultants seniors vous répondent sous 24 heures ouvrées.
@@ -57,25 +57,25 @@ export default function ContactPage() {
         links={[
           {
             href: '/services',
-            label: 'Services',
-            tag: 'Expertises',
-            summary: 'Découvrez en détail nos pôles SEO technique, Google Ads, Meta Ads et Data.',
+            label: 'Expertises',
+            tag: 'Pôles',
+            summary: 'Découvrez en détail nos pôles SEO technique, Search Ads, Social Ads et Data.',
           },
           {
             href: '/solutions',
-            label: 'Solutions',
+            label: 'Dispositifs',
             tag: 'Par modèle',
             summary: 'Des feuilles de route pensées pour E-commerce, SaaS B2B et Scale-ups.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Résultats',
             summary: 'Consultez nos preuves de performance et gains mesurés chez nos clients.',
           },
           {
             href: '/a-propos',
-            label: 'À propos',
+            label: 'Vision',
             tag: 'Équipe',
             summary: 'Rencontrez les consultants seniors et les valeurs de l’agence Reflexeo.',
           },

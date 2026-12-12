@@ -8,16 +8,16 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: "L'Agence",
+  title: 'Méthode',
   description:
-    "Rencontrez l'agence Reflexeo : 7 ans d'expertise senior en SEO, Paid Media et data au service de votre chiffre d'affaires.",
+    "Découvrez la méthode Reflexeo en 4 phases : audit complet, roadmap 90 jours, exécution senior et monitoring continu orienté chiffre d'affaires.",
   path: '/agence',
 });
 
 export default function AgencePage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: "L'Agence", path: '/agence' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Méthode', path: '/agence' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
@@ -27,7 +27,7 @@ export default function AgencePage() {
               Identité &amp; Engagement
             </div>
             <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] text-balance">
-              L&apos;Agence Reflexeo
+              Méthode
             </h1>
             <div className="space-y-4 text-base md:text-lg text-slate-600 leading-relaxed">
               <p>
@@ -259,25 +259,25 @@ export default function AgencePage() {
         links={[
           {
             href: '/a-propos',
-            label: 'À propos',
-            tag: 'Vision',
+            label: 'Vision',
+            tag: 'Identité',
             summary: 'Nos chiffres clés, certifications partenaires et philosophie data-driven.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Track Record',
             summary: 'Découvrez les résultats mesurés obtenus pour nos partenaires.',
           },
           {
             href: '/carrieres',
-            label: 'Carrières',
+            label: 'Recrutement',
             tag: 'Équipe',
             summary: 'Rejoignez nos pôles SEO technique, Media Buying et Data Analytics.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Échange',
             summary: 'Planifiez un diagnostic stratégique avec un consultant senior Reflexeo.',
           },

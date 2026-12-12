@@ -7,9 +7,9 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Journal',
+  title: 'Publications',
   description:
-    "Analyses exclusives, guides SEO technique, tendances Paid Media et stratégies data-driven rédigés par les consultants seniors Reflexeo.",
+    "Analyses techniques, guides SEO, tendances Paid Media et stratégies d'attribution rédigés par les consultants seniors de l'agence Reflexeo.",
   path: '/blog',
 });
 
@@ -29,14 +29,14 @@ export default function BlogPage() {
 
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Journal', path: '/blog' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Publications', path: '/blog' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-20 px-6 md:px-10">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">Analyses &amp; Veille</div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-12 text-balance">
-            Le Journal Reflexeo
+            Publications
           </h1>
 
           <div className="rounded-xl border border-slate-200 bg-white divide-y divide-slate-200 overflow-hidden">
@@ -69,25 +69,25 @@ export default function BlogPage() {
         links={[
           {
             href: '/seo-audit',
-            label: 'SEO & Audit',
+            label: 'Audit SEO',
             tag: 'Référencement',
             summary: 'Passez de la veille à l’action avec un audit technique et sémantique complet.',
           },
           {
             href: '/meta-ads',
-            label: 'Meta Ads',
-            tag: 'Social Ads',
+            label: 'Social Ads',
+            tag: 'Paid Social',
             summary: 'Nos dispositifs créatifs et tracking CAPI sur Facebook et Instagram.',
           },
           {
             href: '/data-multicanal',
-            label: 'Data & Analytics',
+            label: 'Tracking & Data',
             tag: 'Attribution',
             summary: 'Unifiez vos signaux marketing et mesurez l’incrémentalité de chaque levier.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Échange',
             summary: 'Échangez avec l’auteur de nos analyses sur vos enjeux d’acquisition.',
           },

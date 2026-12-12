@@ -10,16 +10,16 @@ import { cn } from '@/lib/utils';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'À propos',
+  title: 'Vision',
   description:
-    "Découvrez la vision, les valeurs et l'équipe d'experts seniors derrière Reflexeo, votre partenaire stratégique en acquisition digitale.",
+    "Découvrez la vision, les engagements et l'équipe senior derrière Reflexeo, partenaire indépendant en SEO technique, Paid Media et Data.",
   path: '/a-propos',
 });
 
 export default function AProposPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'À propos', path: '/a-propos' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Vision', path: '/a-propos' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
@@ -28,7 +28,7 @@ export default function AProposPage() {
             Manifeste &amp; Leadership
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-8 text-balance">
-            À propos de Reflexeo
+            Vision
           </h1>
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
             <div className="lg:col-span-7 space-y-5 text-base md:text-lg text-slate-600 leading-relaxed">
@@ -109,7 +109,7 @@ export default function AProposPage() {
               href="/carrieres"
               className={cn(buttonVariants({ variant: 'trendyOutline' }), 'px-7 py-3.5 h-auto text-sm')}
             >
-              Rejoindre l&apos;équipe
+              Recrutement
             </Link>
           </div>
         </div>
@@ -119,25 +119,25 @@ export default function AProposPage() {
         links={[
           {
             href: '/agence',
-            label: "L'Agence",
-            tag: 'Méthode',
+            label: 'Méthode',
+            tag: 'Process',
             summary: 'Notre méthode d’accompagnement en 4 phases et nos engagements de résultats.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Résultats',
             summary: 'Exemples concrets de croissance organique et payante déployés par nos équipes.',
           },
           {
             href: '/carrieres',
-            label: 'Carrières',
-            tag: 'Recrutement',
+            label: 'Recrutement',
+            tag: 'Équipe',
             summary: 'Postes ouverts en SEO technique, Paid Media et Data Intelligence chez Reflexeo.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Échange',
             summary: 'Prenez rendez-vous avec un directeur de pôle pour auditer votre stratégie.',
           },

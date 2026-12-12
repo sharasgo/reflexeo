@@ -9,9 +9,9 @@ import InternalLinksSection from '@/components/InternalLinksSection';
 import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Solutions',
+  title: 'Dispositifs',
   description:
-    "Des solutions de croissance digitale sur mesure pour e-commerce, SaaS B2B et marques ambitieuses : acquisition rentable et scaling durable.",
+    "Des dispositifs d'acquisition sur mesure pour e-commerce, SaaS B2B et scale-ups : feuilles de route SEO, Paid Media et Data orientées marge.",
   path: '/solutions',
 });
 
@@ -23,8 +23,8 @@ const solutions = [
     description:
       'Optimisation des flux produits Shopping, architecture SEO de catalogues volumineux et campagnes Meta Ads dynamiques pour maximiser le panier moyen et la récurrence.',
     links: [
-      { label: 'SEO & Audit', href: '/seo-audit' },
-      { label: 'Meta Ads', href: '/meta-ads' },
+      { label: 'Audit SEO', href: '/seo-audit' },
+      { label: 'Social Ads', href: '/meta-ads' },
     ],
   },
   {
@@ -34,8 +34,8 @@ const solutions = [
     description:
       'Stratégie éditoriale orientée intention décisionnelle, campagnes Google Search à forte intention et attribution multi-touch reliée à votre CRM pour accélérer le pipeline.',
     links: [
-      { label: 'Google Ads', href: '/google-ads' },
-      { label: 'Data & Analytics', href: '/data-multicanal' },
+      { label: 'Search Ads', href: '/google-ads' },
+      { label: 'Tracking & Data', href: '/data-multicanal' },
     ],
   },
   {
@@ -45,8 +45,8 @@ const solutions = [
     description:
       'Tunnels de conversion à haute vélocité, landing pages testées en continu et ciblage granulaire Search & Social pour générer des demandes commerciales qualifiées.',
     links: [
-      { label: 'Services', href: '/services' },
-      { label: 'Contact', href: '/contact' },
+      { label: 'Expertises', href: '/services' },
+      { label: 'Rendez-vous', href: '/contact' },
     ],
   },
   {
@@ -56,8 +56,8 @@ const solutions = [
     description:
       'Déploiement international SEO multilingue, gouvernance tracking server-side et allocation budgétaire dynamique pour conquérir de nouveaux marchés sans diluer vos marges.',
     links: [
-      { label: 'Data & Analytics', href: '/data-multicanal' },
-      { label: 'Études de cas', href: '/etudes-de-cas' },
+      { label: 'Tracking & Data', href: '/data-multicanal' },
+      { label: 'Réalisations', href: '/etudes-de-cas' },
     ],
   },
 ];
@@ -65,7 +65,7 @@ const solutions = [
 export default function SolutionsPage() {
   return (
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B]">
-      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Solutions', path: '/solutions' }])} />
+      <JsonLd data={createBreadcrumbJsonLd([{ name: 'Dispositifs', path: '/solutions' }])} />
       <Navbar />
 
       <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
@@ -74,7 +74,7 @@ export default function SolutionsPage() {
             Architectures de croissance
           </div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">
-            Solutions par modèle économique
+            Dispositifs
           </h1>
           <div className="max-w-3xl space-y-8">
             <p className="text-lg md:text-xl text-slate-600 leading-relaxed">
@@ -130,25 +130,25 @@ export default function SolutionsPage() {
         links={[
           {
             href: '/services',
-            label: 'Services',
-            tag: 'Expertises',
-            summary: 'Détail de nos pôles SEO technique, Google Ads, Meta Ads et Data Analytics.',
+            label: 'Expertises',
+            tag: 'Pôles',
+            summary: 'Détail de nos pôles SEO technique, Search Ads, Social Ads et Tracking & Data.',
           },
           {
             href: '/etudes-de-cas',
-            label: 'Études de cas',
+            label: 'Réalisations',
             tag: 'Preuves',
             summary: 'Découvrez comment nos clients transforment leurs budgets en croissance mesurable.',
           },
           {
             href: '/agence',
-            label: "L'Agence",
-            tag: 'Équipe',
+            label: 'Méthode',
+            tag: 'Process',
             summary: 'Une structure agile dédiée à la performance brute et au pilotage transparent.',
           },
           {
             href: '/contact',
-            label: 'Contact',
+            label: 'Rendez-vous',
             tag: 'Diagnostic',
             summary: 'Planifiez un échange stratégique avec un consultant senior Reflexeo.',
           },

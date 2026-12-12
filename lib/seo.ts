@@ -20,6 +20,8 @@ export function createPageMetadata({
   const canonicalPath = path === '/' ? '/' : path.startsWith('/') ? path : `/${path}`;
   const fullUrl = canonicalPath === '/' ? SITE_URL : `${SITE_URL}${canonicalPath}`;
 
+  const ogImage = `${SITE_URL}/images/hero-reflexeo-studio.jpg`;
+
   return {
     title: fullTitle,
     description,
@@ -33,11 +35,20 @@ export function createPageMetadata({
       siteName: SITE_NAME,
       title: fullTitle,
       description,
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: `${SITE_NAME} — Agence SEO, Paid Media & Data`,
+        },
+      ],
     },
     twitter: {
       card: 'summary_large_image',
       title: fullTitle,
       description,
+      images: [ogImage],
     },
   };
 }
