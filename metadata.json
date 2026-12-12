@@ -1,0 +1,8 @@
+{
+  "name": "Reflexeo.net",
+  "description": "High-performance digital strategy agency specializing in SEO and Paid Advertising (Meta Ads, Google Ads).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
