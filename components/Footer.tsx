@@ -111,11 +111,7 @@ export default function Footer() {
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-6">
           <div className="text-xs text-slate-400">
-            © {new Date().getFullYear()}{' '}
-            <span className="text-[8px] font-logo font-extrabold tracking-[0.16em] text-slate-200">
-              REFLEXEO
-            </span>{' '}
-            · Tous droits réservés.
+            © {new Date().getFullYear()} Reflexeo · Tous droits réservés.
           </div>
           <div className="flex gap-6 text-xs text-slate-400">
             <Link href="/mentions-legales" className="hover:text-white transition-colors">
