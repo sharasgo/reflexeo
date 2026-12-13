@@ -9,7 +9,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Rendez-vous',
   description:
-    "Prenez rendez-vous avec un consultant senior Reflexeo pour un audit SEO, une estimation Search ou Social Ads et un plan d'action sous 24h.",
+    "Échangez directement avec un consultant Reflexeo à Paris pour évaluer votre potentiel SEO, Google Ads ou Meta Ads sous 24 heures.",
   path: '/contact',
 });
 

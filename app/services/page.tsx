@@ -13,7 +13,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Expertises',
   description:
-    "Découvrez les expertises d'acquisition Reflexeo : SEO technique, Search Ads, Social Ads et tracking server-side pour piloter votre croissance.",
+    "Quatre pôles complémentaires pour accélérer votre acquisition : référencement naturel, publicité Search, Social Ads et mesure fiable.",
   path: '/services',
 });
 

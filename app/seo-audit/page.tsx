@@ -10,7 +10,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Audit SEO',
   description:
-    "Audit technique SEO complet, analyse de logs, stratégie sémantique et netlinking par Reflexeo pour développer durablement votre trafic Google.",
+    "Diagnostic SEO approfondi, analyse de crawl, optimisation technique et stratégie éditoriale pour gagner durablement des positions sur Google.",
   path: '/seo-audit',
 });
 

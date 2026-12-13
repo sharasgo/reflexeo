@@ -10,9 +10,9 @@ import CTASection from '@/components/CTASection';
 import { createPageMetadata } from '@/lib/seo';
 
 export const metadata: Metadata = createPageMetadata({
-  title: 'Reflexeo | Agence SEO, Paid Media & Data',
+  title: 'Reflexeo — Acquisition digitale, SEO & Publicité',
   description:
-    "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
+    "Cabinet indépendant basé à Paris dédié à l'acquisition rentable : référencement naturel, campagnes Google & Meta Ads et mesure de performance.",
   path: '/',
   isHome: true,
 });

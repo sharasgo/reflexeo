@@ -13,7 +13,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Réalisations',
   description:
-    "Explorez nos réalisations clients mesurées en SEO, Search Ads et Social Ads : croissance organique, baisse du CAC et amélioration du ROAS.",
+    "Exemples concrets de projets menés en SEO, Google Ads et Meta Ads : hausse du trafic qualifié, réduction du CAC et revenus additionnels.",
   path: '/etudes-de-cas',
 });
 

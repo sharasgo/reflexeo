@@ -9,7 +9,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Publications',
   description:
-    "Analyses techniques, guides SEO, tendances Paid Media et stratégies d'attribution rédigés par les consultants seniors de l'agence Reflexeo.",
+    "Retours d'expérience, décryptages Google Search, bonnes pratiques Social Ads et guides tracking signés par nos consultants parisiens.",
   path: '/blog',
 });
 

@@ -16,11 +16,11 @@ export function createPageMetadata({
   path,
   isHome = false,
 }: PageMetadataOptions): Metadata {
-  const fullTitle = isHome ? title : `${title} | ${SITE_NAME}`;
+  const fullTitle = isHome ? title : `${title} — ${SITE_NAME}`;
   const canonicalPath = path === '/' ? '/' : path.startsWith('/') ? path : `/${path}`;
   const fullUrl = canonicalPath === '/' ? SITE_URL : `${SITE_URL}${canonicalPath}`;
 
-  const ogImage = `${SITE_URL}/images/hero-reflexeo-studio.jpg`;
+  const ogImage = `${SITE_URL}/images/hero-architectural-monolith.jpg`;
 
   return {
     title: fullTitle,
@@ -40,7 +40,7 @@ export function createPageMetadata({
           url: ogImage,
           width: 1200,
           height: 630,
-          alt: `${SITE_NAME} — Agence SEO, Paid Media & Data`,
+          alt: `${SITE_NAME} — Cabinet d'acquisition digitale à Paris`,
         },
       ],
     },
@@ -88,7 +88,7 @@ export function createRootJsonLd() {
         url: SITE_URL,
         inLanguage: 'fr-FR',
         description:
-          "Agence digitale data-driven spécialisée en SEO technique, Meta Ads, Google Ads et analytics multi-canal.",
+          "Cabinet parisien d'acquisition digitale spécialisé en référencement naturel, publicité Search & Social et mesure de rentabilité.",
         publisher: {
           '@id': `${SITE_URL}/#organization`,
         },
@@ -99,10 +99,10 @@ export function createRootJsonLd() {
         name: SITE_NAME,
         alternateName: 'REFLEXEO',
         url: SITE_URL,
-        logo: `${SITE_URL}/assets/aistudio/Gemini_Generated_Image_cz01y7cz01y7cz01_484aa721.jpeg`,
+        logo: `${SITE_URL}/icon-192.png`,
         email: 'contact@reflexeo.net',
         description:
-          "Agence d'acquisition et de stratégie digitale spécialisée en référencement naturel (SEO), Paid Media (Meta Ads, Google Ads) et data intelligence.",
+          "Cabinet conseil en croissance digitale : audit SEO, gestion Google Ads et Meta Ads, tracking server-side et attribution multi-canal.",
         address: {
           '@type': 'PostalAddress',
           addressLocality: 'Paris',

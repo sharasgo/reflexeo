@@ -8,7 +8,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Confidentialité',
   description:
-    "Politique de confidentialité et gestion des données personnelles RGPD de Reflexeo : collecte, cookies, conservation et droits utilisateurs.",
+    "Engagements RGPD de Reflexeo relatifs au traitement de vos données personnelles, à la gestion des cookies et à l'exercice de vos droits.",
   path: '/confidentialite',
 });
 

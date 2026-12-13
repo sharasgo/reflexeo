@@ -10,7 +10,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Méthode',
   description:
-    "Découvrez la méthode Reflexeo en 4 phases : audit complet, roadmap 90 jours, exécution senior et monitoring continu orienté chiffre d'affaires.",
+    "Notre accompagnement en quatre étapes clés : diagnostic initial, priorisation 90 jours, déploiement opérationnel et suivi hebdomadaire.",
   path: '/agence',
 });
 

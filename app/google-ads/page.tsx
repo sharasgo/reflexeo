@@ -9,7 +9,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Search Ads',
   description:
-    "Agence certifiée Google Partner : architecture Search Ads et Shopping scalable, optimisation du Quality Score et pilotage orienté rentabilité.",
+    "Gestion experte de vos campagnes Google Search, Shopping et Performance Max pour capter la demande intentionniste au meilleur coût.",
   path: '/google-ads',
 });
 

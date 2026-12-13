@@ -12,7 +12,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Recrutement',
   description:
-    "Rejoignez l'équipe Reflexeo : postes ouverts en SEO technique, Media Buying et Analytics Engineering au sein d'une structure agile et senior.",
+    "Offres d'emploi chez Reflexeo à Paris et en hybride : consultants SEO, spécialistes Paid Media et profils Analytics & Tracking.",
   path: '/carrieres',
 });
 

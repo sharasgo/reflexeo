@@ -11,7 +11,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Dispositifs',
   description:
-    "Des dispositifs d'acquisition sur mesure pour e-commerce, SaaS B2B et scale-ups : feuilles de route SEO, Paid Media et Data orientées marge.",
+    "Programmes de croissance dédiés aux e-commerçants, éditeurs SaaS B2B et marques en expansion : SEO, campagnes payantes et pilotage ROI.",
   path: '/solutions',
 });
 

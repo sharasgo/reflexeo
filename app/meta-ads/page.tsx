@@ -9,7 +9,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Social Ads',
   description:
-    "Campagnes Social Ads performantes sur Facebook et Instagram : sprints créatifs UGC, tracking CAPI server-side et pilotage orienté ROAS net.",
+    "Acquisition payante sur Facebook et Instagram : création de formats performants, intégration Conversions API et gestion budgétaire agile.",
   path: '/meta-ads',
 });
 

@@ -8,7 +8,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Mentions Légales',
   description:
-    "Consultez les mentions légales, informations d'éditeur, hébergement et propriété intellectuelle du site officiel Reflexeo (www.reflexeo.net).",
+    "Informations légales officielles de Reflexeo : coordonnées de l'éditeur, conditions d'utilisation et droits de propriété intellectuelle.",
   path: '/mentions-legales',
 });
 

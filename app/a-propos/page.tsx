@@ -12,7 +12,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Vision',
   description:
-    "Découvrez la vision, les engagements et l'équipe senior derrière Reflexeo, partenaire indépendant en SEO technique, Paid Media et Data.",
+    "Présentation du cabinet Reflexeo : indépendance, transparence des comptes publicitaires et équipe dédiée à votre rentabilité digitale.",
   path: '/a-propos',
 });
 

@@ -30,9 +30,9 @@ import { createRootJsonLd, SITE_URL } from "@/lib/seo";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Reflexeo | Agence SEO, Paid Media & Data",
+  title: "Reflexeo — Acquisition digitale, SEO & Publicité",
   description:
-    "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
+    "Cabinet indépendant basé à Paris dédié à l'acquisition rentable : référencement naturel, campagnes Google & Meta Ads et mesure de performance.",
   alternates: {
     canonical: "/",
   },
@@ -41,24 +41,24 @@ export const metadata: Metadata = {
     locale: "fr_FR",
     url: SITE_URL,
     siteName: "Reflexeo",
-    title: "Reflexeo | Agence SEO, Paid Media & Data",
+    title: "Reflexeo — Acquisition digitale, SEO & Publicité",
     description:
-      "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
+      "Cabinet indépendant basé à Paris dédié à l'acquisition rentable : référencement naturel, campagnes Google & Meta Ads et mesure de performance.",
     images: [
       {
-        url: `${SITE_URL}/images/hero-reflexeo-studio.jpg`,
+        url: `${SITE_URL}/images/hero-architectural-monolith.jpg`,
         width: 1200,
         height: 630,
-        alt: "Reflexeo — Agence SEO, Paid Media & Data",
+        alt: "Reflexeo — Cabinet d'acquisition digitale à Paris",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Reflexeo | Agence SEO, Paid Media & Data",
+    title: "Reflexeo — Acquisition digitale, SEO & Publicité",
     description:
-      "Amplifiez votre impact digital avec Reflexeo, agence data-driven spécialisée en SEO technique, Meta Ads, Google Ads et croissance mesurable.",
-    images: [`${SITE_URL}/images/hero-reflexeo-studio.jpg`],
+      "Cabinet indépendant basé à Paris dédié à l'acquisition rentable : référencement naturel, campagnes Google & Meta Ads et mesure de performance.",
+    images: [`${SITE_URL}/images/hero-architectural-monolith.jpg`],
   },
   icons: {
     icon: [

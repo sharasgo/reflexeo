@@ -10,7 +10,7 @@ import { createBreadcrumbJsonLd, createPageMetadata } from '@/lib/seo';
 export const metadata: Metadata = createPageMetadata({
   title: 'Tracking & Data',
   description:
-    "Infrastructure GTM server-side RGPD, modèles d'attribution multi-touch et dashboards BigQuery sur mesure pour piloter votre croissance data.",
+    "Mise en place GTM server-side, conformité RGPD, attribution multi-touch et tableaux de bord Looker Studio pour fiabiliser vos décisions.",
   path: '/data-multicanal',
 });
 
