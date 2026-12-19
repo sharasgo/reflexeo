@@ -87,7 +87,7 @@ export default function BlogPostPage() {
     <main>
       <Navbar />
 
-      <article className="pt-32 pb-24">
+      <article className="pt-24 pb-24">
         {/* Header Section */}
         <div className="container mx-auto px-4 mb-12">
           <div className="max-w-4xl mx-auto space-y-8">

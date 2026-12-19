@@ -35,7 +35,7 @@ export default function Hero() {
   const { openModal } = useContactModal();
 
   return (
-    <section className="pt-28 md:pt-36 pb-16 md:pb-20 border-b border-slate-200 bg-gradient-to-b from-white via-[#F7F8FA] to-[#F7F8FA]">
+    <section className="pt-24 md:pt-[104px] pb-16 md:pb-20 border-b border-slate-200 bg-gradient-to-b from-white via-[#F7F8FA] to-[#F7F8FA]">
       <div className="max-w-7xl mx-auto px-6 md:px-10">
         {/* Centered Mainstream Hero Header */}
         <div className="max-w-4xl mx-auto text-center space-y-6">

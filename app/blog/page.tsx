@@ -32,7 +32,7 @@ export default function BlogPage() {
       <JsonLd data={createBreadcrumbJsonLd([{ name: 'Publications', path: '/blog' }])} />
       <Navbar />
 
-      <section className="pt-28 md:pt-36 pb-20 px-6 md:px-10">
+      <section className="pt-24 md:pt-[104px] pb-20 px-6 md:px-10">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">Analyses &amp; Veille</div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-12 text-balance">

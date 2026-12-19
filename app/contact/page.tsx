@@ -19,7 +19,7 @@ export default function ContactPage() {
       <JsonLd data={createBreadcrumbJsonLd([{ name: 'Rendez-vous', path: '/contact' }])} />
       <Navbar />
 
-      <section className="pt-28 md:pt-36 pb-12 px-6 md:px-10 border-b border-slate-200">
+      <section className="pt-24 md:pt-[104px] pb-12 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">Démarrer un projet</div>
           <h1 className="text-4xl md:text-6xl font-bold font-display tracking-tight text-[#0B132B] mb-6 text-balance">

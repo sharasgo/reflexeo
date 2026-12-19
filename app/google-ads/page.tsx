@@ -19,7 +19,7 @@ export default function GoogleAdsPage() {
       <JsonLd data={createBreadcrumbJsonLd([{ name: 'Search Ads', path: '/google-ads' }])} />
       <Navbar />
 
-      <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
+      <section className="pt-24 md:pt-[104px] pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto">
           <div className="text-xs font-semibold text-[#1D4ED8] mb-4">
             Google Ads · Search &amp; Shopping

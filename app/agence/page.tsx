@@ -20,7 +20,7 @@ export default function AgencePage() {
       <JsonLd data={createBreadcrumbJsonLd([{ name: 'Méthode', path: '/agence' }])} />
       <Navbar />
 
-      <section className="pt-28 md:pt-36 pb-16 px-6 md:px-10 border-b border-slate-200">
+      <section className="pt-24 md:pt-[104px] pb-16 px-6 md:px-10 border-b border-slate-200">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
           <div className="lg:col-span-7 space-y-6">
             <div className="text-xs font-semibold text-[#1D4ED8]">

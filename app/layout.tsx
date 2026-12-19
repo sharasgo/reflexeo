@@ -93,7 +93,7 @@ export default function RootLayout({
         <JsonLd data={createRootJsonLd()} />
         <InteractiveBackground />
         <ContactProvider>
-          <div className="pt-20 md:pt-0">
+          <div>
             {children}
           </div>
           <ContactModal />

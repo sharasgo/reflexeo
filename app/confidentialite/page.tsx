@@ -17,7 +17,7 @@ export default function Confidentialite() {
     <main className="min-h-screen bg-[#F7F8FA] text-[#0B132B] flex flex-col">
       <JsonLd data={createBreadcrumbJsonLd([{ name: 'Confidentialité', path: '/confidentialite' }])} />
       <Navbar />
-      <section className="flex-1 pt-32 pb-20 px-6 md:px-10">
+      <section className="flex-1 pt-24 pb-20 px-6 md:px-10">
         <div className="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl p-8 md:p-12 space-y-6">
           <div className="text-xs font-semibold text-[#1D4ED8]">Protection des données &amp; RGPD</div>
           <h1 className="text-3xl md:text-5xl font-bold font-display tracking-tight text-[#0B132B]">
