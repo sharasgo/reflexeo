@@ -208,6 +208,57 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Human Team Section */}
+      <section className="py-20 md:py-24 px-6 md:px-10 border-b border-slate-200 bg-[#F7F8FA]">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <div className="lg:col-span-5 space-y-6">
+            <div className="text-xs font-semibold text-[#1D4ED8]">
+              L&apos;équipe Reflexeo
+            </div>
+            <h2 className="text-3xl md:text-4xl font-bold font-display tracking-tight text-[#0B132B] text-balance leading-[1.12]">
+              Des experts seniors, pas de couche commerciale.
+            </h2>
+            <p className="text-sm md:text-base text-slate-600 leading-relaxed">
+              Basés à Paris, nos consultants en SEO technique, Paid Media et data travaillent en lien direct avec vos équipes chaque semaine. Vous connaissez les personnes qui pilotent concrètement vos budgets et vos résultats.
+            </p>
+            <div className="grid grid-cols-2 gap-6 pt-5 border-t border-slate-200">
+              <div className="space-y-1">
+                <div className="text-xl font-bold font-mono tabular-nums text-[#0B132B]">
+                  100%
+                </div>
+                <div className="text-xs text-slate-500">Consultants seniors dédiés</div>
+              </div>
+              <div className="space-y-1">
+                <div className="text-xl font-bold font-mono tabular-nums text-[#0B132B]">
+                  Paris 8e
+                </div>
+                <div className="text-xs text-slate-500">Équipe interne, sans sous-traitance</div>
+              </div>
+            </div>
+            <div className="pt-1">
+              <Link
+                href="/a-propos"
+                className="inline-flex items-center gap-2 text-sm font-semibold text-[#0B132B] hover:text-[#1D4ED8] transition-colors"
+              >
+                Découvrir le cabinet
+                <ArrowRight className="w-4 h-4" />
+              </Link>
+            </div>
+          </div>
+
+          <div className="lg:col-span-7">
+            <div className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-100 aspect-[16/10]">
+              <img
+                src="/images/reflexeo-studio-candid.jpg"
+                alt="Deux consultants seniors Reflexeo étudiant une architecture stratégique sur table dans notre studio parisien"
+                referrerPolicy="no-referrer"
+                className="w-full h-full object-cover object-[center_20%]"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
       <CTASection />
       <Footer />
     </main>
