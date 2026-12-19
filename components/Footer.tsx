@@ -2,21 +2,51 @@
 
 import { useState } from 'react';
 import Link from 'next/link';
+import { ArrowRight } from 'lucide-react';
 import { toast } from 'sonner';
-import { Button } from '@/components/ui/button';
 
 export default function Footer() {
   const [loading, setLoading] = useState(false);
 
-  const handleNewsletterSubmit = (e: React.FormEvent<HTMLFormElement>) => {
+  const handleNewsletterSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    setLoading(true);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
+    const email = String(formData.get('email') || '').trim();
+    const honeypot = String(formData.get('company_fax') || '');
 
-    setTimeout(() => {
+    setLoading(true);
+    try {
+      const response = await fetch('/api/contact', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          type: 'newsletter',
+          email,
+          honeypot,
+        }),
+      });
+
+      const data = (await response.json().catch(() => ({}))) as {
+        error?: string;
+        message?: string;
+      };
+
+      if (!response.ok) {
+        toast.error(
+          data.error ||
+            "Impossible de finaliser l'inscription pour le moment."
+        );
+        return;
+      }
+
+      toast.success(data.message || 'Inscription transmise à contact@reflexeo.net.');
+      form.reset();
+    } catch {
+      toast.error("Impossible de joindre le serveur d'envoi.");
+    } finally {
       setLoading(false);
-      toast.success('Merci pour votre inscription à la newsletter.');
-      (e.target as HTMLFormElement).reset();
-    }, 800);
+    }
   };
 
   return (
@@ -90,21 +120,43 @@ export default function Footer() {
             <p className="text-xs text-slate-400 leading-relaxed">
               Recevez nos analyses techniques sur les évolutions Google Search, Meta CAPI et l&apos;attribution.
             </p>
-            <form onSubmit={handleNewsletterSubmit} className="space-y-3">
-              <input
-                type="email"
-                required
-                placeholder="votre@entreprise.com"
-                className="bg-white/5 border border-white/15 rounded-md px-3.5 py-2.5 text-xs text-white w-full focus:outline-none focus:border-blue-400 placeholder:text-slate-500"
-              />
-              <Button
-                type="submit"
-                disabled={loading}
-                variant="trendy"
-                className="w-full py-2.5 h-auto text-xs bg-[#1D4ED8] hover:bg-blue-600 text-white"
+            <form onSubmit={handleNewsletterSubmit} className="space-y-2">
+              <div className="sr-only" aria-hidden="true">
+                <label htmlFor="footer-company-fax">Ne pas remplir</label>
+                <input
+                  id="footer-company-fax"
+                  name="company_fax"
+                  type="text"
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
+              </div>
+              <label
+                htmlFor="footer-newsletter-email"
+                className="block text-[11px] font-medium text-slate-300"
               >
-                {loading ? 'Inscription...' : "S'inscrire à la veille"}
-              </Button>
+                Email professionnel
+              </label>
+              <div className="flex items-center gap-2 border-b border-white/25 focus-within:border-blue-400 pb-1.5 transition-colors">
+                <input
+                  id="footer-newsletter-email"
+                  name="email"
+                  type="email"
+                  required
+                  className="bg-transparent border-0 px-0 py-1 text-xs text-white w-full focus:outline-none"
+                />
+                <button
+                  type="submit"
+                  disabled={loading}
+                  className="inline-flex items-center gap-1.5 text-xs font-semibold text-blue-300 hover:text-white disabled:opacity-50 transition-colors whitespace-nowrap shrink-0 py-1"
+                >
+                  {loading ? 'Envoi...' : "S'inscrire"}
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+              <p className="text-[11px] text-slate-500">
+                1 envoi par mois · Désinscription en un clic.
+              </p>
             </form>
           </div>
         </div>
